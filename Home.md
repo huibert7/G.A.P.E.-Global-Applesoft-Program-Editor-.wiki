@@ -31,3 +31,9 @@ Type:		Y
 Type:		T <CR>
 Displayed:	NO PROGRAM IS LOADED	(The program has been erased)
 ```
+
+# Position commands
+Unlike Applesoft BASIC which treats your program simply as an unconnected collection of program lines, G.A.P.E. treats your program as a file. That is what gives G.A.P.E. its power to quickly move within your program and the reason why it has the word “GLOBAL” in its name.
+ G.A.P.E. always point to a program line which is considered the “current” line. Position commands allow you to change the line G.A.P.E. points to.
+
+We will use the following sample program to illustrate how these commands work:
