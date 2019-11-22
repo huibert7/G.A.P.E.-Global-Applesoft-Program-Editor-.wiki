@@ -45,3 +45,7 @@ We will use the following sample program to illustrate how these commands work:
 40 PRINT “ANGLE IN DEGREES = “;A
 50 END
 ```
+## The TOP command
+This command moves the pointer to the first Applesoft BASIC program line and displays it.
+
+**Example**
