@@ -49,3 +49,10 @@ We will use the following sample program to illustrate how these commands work:
 This command moves the pointer to the first Applesoft BASIC program line and displays it.
 
 **Example**
+```
+Type:		TOP<CR>
+Displayed:	TOP
+		10  HOME
+	  	: VTAB 10
+	  	: HTAB 5
+```
