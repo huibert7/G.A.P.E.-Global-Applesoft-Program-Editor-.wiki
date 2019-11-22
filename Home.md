@@ -25,9 +25,9 @@ This command erases the Applesoft BASIC application currently stored in memory. 
 
 **Example**
 ```
-Type:	CTRL-N
+Type:		CTRL-N
 Displayed:	NEW: OK? (Y/N):
-Type:	Y
-Type:	T <CR>
+Type:		Y
+Type:		T <CR>
 Displayed:	NO PROGRAM IS LOADED	(The program has been erased)
 ```
