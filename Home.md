@@ -18,14 +18,15 @@ All these commands work exclusively with Drive 1. If you want to work with Drive
 G.A.P.E was designed with DOS 3.3. in mind and therefore will not recognize disks formatted with previous versions of this OS or with the PRODOS Operating System.
 
 ### The QUIT command
-By pressing CTRL-Q you can exit the editor and return to the familiar Applesoft prompt. This is a command that you will use very often since you will need to quit G.A.P.E. in order to execute your Applesoft program. Returning to the G.A.P.E. editor is very simple, just type the following command: **&**
+By pressing CTRL-Q you can exit the editor and return to the familiar Applesoft prompt. This is a command that you will use very often since you will need to quit G.A.P.E. in order to execute your Applesoft program. Returning to the G.A.P.E. editor is very simple, just type the following command: **& <CR>**
 
 ### The NEW command
 This command erases the Applesoft BASIC application currently stored in memory. Since this cannot be undone, G.A.P.E. asks for confirmation before it executes the command (press Y to confirm or N to cancel the operation).
 
 **Example**
-Type:	CTRL-N
+```Type:	CTRL-N
 Displayed:	NEW: OK? (Y/N):
 Type:	Y
 Type:	T <CR>
 Displayed:	NO PROGRAM IS LOADED	(The program has been erased)
+```
