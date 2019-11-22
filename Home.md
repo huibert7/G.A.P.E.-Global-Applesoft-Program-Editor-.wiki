@@ -24,7 +24,8 @@ By pressing CTRL-Q you can exit the editor and return to the familiar Applesoft 
 This command erases the Applesoft BASIC application currently stored in memory. Since this cannot be undone, G.A.P.E. asks for confirmation before it executes the command (press Y to confirm or N to cancel the operation).
 
 **Example**
-```Type:	CTRL-N
+```
+Type:	CTRL-N
 Displayed:	NEW: OK? (Y/N):
 Type:	Y
 Type:	T <CR>
