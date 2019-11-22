@@ -24,7 +24,7 @@ By pressing CTRL-Q you can exit the editor and return to the familiar Applesoft 
 This command erases the Applesoft BASIC application currently stored in memory. Since this cannot be undone, G.A.P.E. asks for confirmation before it executes the command (press Y to confirm or N to cancel the operation).
 
 **Example**
-```
+c
 Type:		CTRL-N
 Displayed:	NEW: OK? (Y/N):
 Type:		Y
@@ -37,3 +37,11 @@ Unlike Applesoft BASIC which treats your program simply as an unconnected collec
  G.A.P.E. always point to a program line which is considered the “current” line. Position commands allow you to change the line G.A.P.E. points to.
 
 We will use the following sample program to illustrate how these commands work:
+
+```
+10 HOME
+20 INPUT “ENTER THE ANGLE IN RADIANS”;A 
+30 A=(A*180)/3.14
+40 PRINT “ANGLE IN DEGREES = “;A
+50 END
+```
