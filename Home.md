@@ -1,4 +1,4 @@
-# Welcome to the G.A.P.E. wiki!
+# Welcome to the G.A.P.E. manual
 
 # Control commands
 These commands are triggered by simultaneously pressing the CTRL (ConTRol) key and a second one. Control commands can only be invoked when the cursor is blinking on the first column of the screen.
@@ -305,3 +305,32 @@ Type:	P<CR>.            (Prints the whole program on the printer)
 ```
 **Note**<br>
 In order to route the program’s output back to the screen just use: PR#0
+
+# Appendices
+
+## Appendix A - Error Messages
+
+## DOS error messages
+These error messages appear on the last line of the screen. For additional information about these errors please read Apple’s DOS 3.3 user manual. The most frequent DOS errors you may get are the following:
+
+**FILE NOT FOUND**<br>
+You computer can’t find the specified Applesoft program on the floppy disk. You may have misspelled the name of the program or inserted the wrong floppy disk.<br>
+**I/O ERROR**<br>
+The computer cannot read the data from the floppy disk. The magnetic media may be damaged or you may have failed to properly close the drive’s lid.<br>
+**DISK FULL**<br>
+Your floppy disk doesn’t have enough free space to save your program.<br>
+**WRITE PROTECTED**<br>
+You tried to write data to a write-protected floppy disk. Remove the write-protect tab before saving your program.<br>
+
+##G.A.P.E. error messages
+
+**SORRY**<br>
+G.A.P.E couldn’t understand the command you entered. You probably misspelled the name of the command. Please check the syntax of the command you want to use.<br>
+**NO SUCH LINE**<br>
+The line you want G.A.P.E. to point to doesn’t exist.<br>
+**BAD ARG #**
+You have provided an incorrect argument value to a command. Please check the syntax of the command you want to use. The argument value may be out-of-bounds.<br>
+**TOP**<br>
+You have reached the first line of the program.<br>
+**BOTTOM**<br>
+You have reached the last line of the program.
