@@ -329,8 +329,8 @@ G.A.P.E couldn’t understand the command you entered. You probably misspelled t
 **NO SUCH LINE**<br>
 The line you want G.A.P.E. to point to doesn’t exist.<br>
 **BAD ARG #**
-You have provided an incorrect argument value to a command. Please check the syntax of the command you want to use. The argument value may be out-of-bounds.<br>
+You have provided an incorrect argument value to a command. Please check the syntax of the command you want to use. The argument value may be out-of-bounds.<p>
 **TOP**<br>
-You have reached the first line of the program.<br>
+You have reached the first line of the program.<p>
 **BOTTOM**<br>
 You have reached the last line of the program.
