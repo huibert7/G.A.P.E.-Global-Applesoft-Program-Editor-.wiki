@@ -234,8 +234,8 @@ VALUE is a 16 bits hexadecimal integer (between 0 and FFFF).
 
 **Example**
 ```
-Type:	H$E5<CR>
+Type:		H$E5<CR>
 Displayed:	=229
-Type:	H$C050
+Type:		H$C050
 Displayed:	=49232
 ```
