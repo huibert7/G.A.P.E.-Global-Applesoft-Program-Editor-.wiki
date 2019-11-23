@@ -279,3 +279,29 @@ The syntax for this command is as follows:
 LINE contains an integer value between 1 and 63999 (those are the valid line numbers in Applesoft BASIC). If a LINE number is not provided, EDIT will edit the line currently pointed to by G.A.P.E.
 
 After entering the EDIT command, G.A.P.E. will display the line to edit and the cursor will be placed just after the line number, waiting for a command. The following table displays all the commands available while in EDIT mode.
+
+**Note**<br>
+Both in EDIT and in TYPE mode, right and left arrow keys work as expected and allow you to move the cursor over your line of code. The only difference is that you will not be able to move past the last character in that line. In addition you will not be able to use the I (Insert) command once your line of code has reached the 250 characters limit.
+
+On the bottom line of the screen, while in EDITing a line of code, G.A.P.E. will display a message indicating which mode is currently active (EDIT: COMMAND or EDIT: TYPE).
+
+# Printing
+G.A.P.E. would be quite useless if it didn’t allow to print a listing of your Applesoft program. That is why it provides a way to route the screen output to a device connected to your Apple II through an interface card installed in one of the available slots.
+
+## The PR# command
+This command activates the device connected to a specified slot (1 to 7) through an interface card. In general serial or parallel interface cards used to connect printers are installed in slot number 1.
+
+The syntax for this command is as follows:
+
+	PR#NUMBER
+
+NUMBER is a 8 bits integer (between 0 and 7).
+
+**Example**
+```
+Type:	PR#1<CR>
+Type:	T<CR>
+Type:	P<CR>.            (Prints the whole program on the printer)
+```
+**Note**<br>
+In order to route the program’s output back to the screen just use: PR#0
