@@ -266,3 +266,16 @@ Displayed:	10 HOME
 Type:		SEARCH B$<CR>
 Displayed:	BOTTOM	(G.A.P.E did not find the string B$)
 ```
+# Editing a BASIC program line
+This is the medular part of the functionality provided by G.A.P.E. because it improves significantly the way in which Applesoft BASIC program lines can be edited. In fact, Apple does not really provide a system to edit BASIC program lines. They expect you to re-enter them completely and this is a complete waste of time. With G.A.P.E. you no longer have to type everything over and over again. Making changes to an existing line is quick and easy.
+
+## The EDIT command
+This command unsurprisingly allows you to quickly and easily edit a program line. G.A.P.E. will display the line in the very same way the PRINT command would, using improved text formatting that makes the code easier to read. This is important because it simplifies editing long program lines and provides consistency with printed program listings (if you have a printer).
+
+The syntax for this command is as follows:
+
+	E<DIT> <LINE>
+
+LINE contains an integer value between 1 and 63999 (those are the valid line numbers in Applesoft BASIC). If a LINE number is not provided, EDIT will edit the line currently pointed to by G.A.P.E.
+
+After entering the EDIT command, G.A.P.E. will display the line to edit and the cursor will be placed just after the line number, waiting for a command. The following table displays all the commands available while in EDIT mode.
