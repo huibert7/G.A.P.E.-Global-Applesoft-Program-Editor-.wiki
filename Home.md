@@ -206,3 +206,12 @@ Displayed:	>
 Type:		<SPACE>
 Displayed:	> 	(AUTO mode has been disabled)
 ```
+## The COLUMN command
+Sometimes, when writing a program you may need to center some text on the screen within a PRINT statement. In those cases it can be useful to easily know how long your text is or on what column you are typing. To solve this issue, the COLUMN functions adds a line of numbers on the penultimate line of the screen.
+
+The syntax for this command is as follows:
+
+	C<OLUMN>
+
+**Note**<br>
+Since column numbers are placed below the cursor (in a protected area of the screen) there is no risk that you could erase them accidentally or that they could interfere with anything you type.
