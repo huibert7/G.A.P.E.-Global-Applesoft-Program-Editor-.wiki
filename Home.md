@@ -223,3 +223,19 @@ The syntax for this command is as follows:
 
 	NO<COLUMN>
 
+## The H$ command
+Applesoft BASIC only works with decimal numbers. However, most of the technical documentation available for the Apple II uses hexadecimal to represent the location of ROM routines and significant memory locations. That is why is really handy to have a quick way to convert hexadecimal values into decimal. That is exactly what the H$ function does.
+
+The syntax for this command is as follows:
+
+	H$ VALUE
+
+VALUE is a 16 bits hexadecimal integer (between 0 and FFFF).
+
+**Example**
+```
+Type:	H$E5<CR>
+Displayed:	=229
+Type:	H$C050
+Displayed:	=49232
+```
