@@ -89,3 +89,22 @@ Displayed:	BOTTOM                  (The program has reached the “bottom”)
 Type:		N -2<CR>
 Displayed:	30 A= (A*180)/3.14
 ```
+## The LINE command
+This command moves the pointer to a specified program line number.
+
+The syntax for this command is as follows:
+
+	L<INE> <NUMBER>
+
+NUMBER is a 16 bits integer (between 1 and 65535).
+
+**Example**
+```
+Type:		B<CR>
+Displayed:	BOTTOM
+		50 END
+Type:		L 10<CR>
+Displayed:	10  HOME
+	 	  : VTAB 10
+	 	  : HTAB 5
+```
