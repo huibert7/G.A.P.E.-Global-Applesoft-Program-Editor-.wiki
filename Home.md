@@ -136,3 +136,29 @@ Displayed:	20 INPUT “ENTER THE ANGLE IN RADIANS”;A
 		50 END
 		BOTTOM.               (The program has reached the “bottom”)
 ```
+## The PP (PinPoint) command
+This command helps the programmer to see the line he/she is editing in context. It displays the two lines preceding and following the current line, without modifying the G.A.P.E. pointer.
+
+The syntax for this command is as follows:
+
+	PP
+
+**Example**
+```
+Type:		L 30<CR>
+Displayed:	30 A=(A*180)/3.14
+Type:		PP<CR>
+Displayed:	10  HOME
+		  : VTAB 10
+		  : HTAB 5
+		20 INPUT “ENTER THE ANGLE IN RADIANS”;A
+		30 A=(A*180)/3.14
+		40 PRINT “ANGLE IN DEGREES = “;A
+		50 END
+```
+# Programming tools
+
+## ESCape key
+Typing a long BASIC program can be a tedious, error-prone task, specially for those of us who aren’t great typists. Even for those who master their keyboard perfectly, productivity can be greatly enhanced by reducing the number of keystrokes required to enter a program. That is why G.A.P.E. provides a system to type in any of the Applesoft BASIC keywords by just pressing two keys (ESC followed by the key corresponding to the desired keyword).
+
+Here is a list of all the Applesoft keywords that can be quickly entered by using the ESCape key with their corresponding shortcut.
