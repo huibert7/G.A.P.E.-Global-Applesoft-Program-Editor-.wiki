@@ -56,3 +56,12 @@ Displayed:	TOP
 	  	: VTAB 10
 	  	: HTAB 5
 ```
+## The BOTTOM command
+This command moves the pointer to the last Applesoft BASIC program line and displays it.
+
+**Example**
+```
+Type:		BOTTOM<CR>
+Displayed:	BOTTOM
+		50 END
+```
