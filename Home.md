@@ -239,3 +239,30 @@ Displayed:	=229
 Type:		H$C050
 Displayed:	=49232
 ```
+## The SEARCH command
+Once a program reaches a certain size it may become quite hard to remember on what line a particular code fragment is located. This command solves this problem by searching your program for a particular string of characters, starting from the “current line”. Every time a match is found, G.A.P.E. will list the line of code.
+
+The syntax for this command is as follows:
+
+	SEARCH STRING</NUMBER>
+
+STRING	is a string consisting of less than 128 characters.
+NUMBER	specifies the number of program lines over which search will be performed. By default its value is 255. NUMBER is an 8 bit value comprised between 1 and 255.
+
+**Note**<br>
+After completing the search, G.A.P.E. will point to the last line that was searched for the specified string.
+
+**Example**<br>
+Enter the following program:
+```
+Type:		T<CR>
+Displayed:	10 HOME
+Type:		S HO<CR>
+Displayed:	10 HOME
+		20 INPUT “HOWDY ?”;A$
+		BOTTOM     (G.A.P.E. found HO in lines 10 and 20 before hitting the end of the program)
+Type:		T<CR>
+Displayed:	10 HOME
+Type:		SEARCH B$<CR>
+Displayed:	BOTTOM	(G.A.P.E did not find the string B$)
+```
