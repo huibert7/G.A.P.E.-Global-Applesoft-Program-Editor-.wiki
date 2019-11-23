@@ -108,3 +108,31 @@ Displayed:	10  HOME
 	 	  : VTAB 10
 	 	  : HTAB 5
 ```
+## The PRINT command
+This command prints a certain number of program lines, starting with the line currently pointed to by G.A.P.E.
+
+The syntax for this command is as follows:
+
+	P<RINT> <NUMBER>
+
+NUMBER is a 16 bits integer (between 1 and 65535). By default, its value is 65535. Therefore, if no NUMBER is provided, G.A.P.E. will print all the program lines until it reaches the end of the Applesoft BASIC program.
+
+**Example**
+```
+Type: 		T<CR>
+Displayed:	TOP
+		10  HOME
+		  : VTAB 10
+		  : HTAB 5
+Type:		 PRINT 2<CR>
+Displayed:	10  HOME
+		  : VTAB 10
+		  : HTAB 5
+		20  INPUT “ENTER THE ANGLE IN RADIANS”;A
+Type:		PRINT<CR>
+Displayed:	20 INPUT “ENTER THE ANGLE IN RADIANS”;A
+		30 A=(A*180)/3.14
+		40 PRINT “ANGLE IN DEGREES = “;A
+		50 END
+		BOTTOM.               (The program has reached the “bottom”)
+```
