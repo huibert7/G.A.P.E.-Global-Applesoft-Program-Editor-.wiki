@@ -167,3 +167,42 @@ This list contains a lot of BASIC keywords and that is why I have tried to make 
 
 **Restrictions**<br>
 The ESCape functions are not available in EDIT mode since that key has a different use in that mode. This is something that we will discuss later on in this manual.
+
+## The AUTO command
+When writing a new Applesoft BASIC program it can be tedious to have to write a new line number every time you want to enter a new line. This command streamlines the whole process.
+
+The syntax for this command is as follows:
+
+	A<UTO> LINE,<INCREMENT>
+
+LINE is a 16 bits integer (between 1 and 63999).
+INCREMENT is a 8 bits integer (between 1 and 255).
+
+Once you execute this command, every time you press the space bar at the beginning of a new line, the number of that line will be entered automatically for you. All you have to do is type the code and press RETURN at the end of the line.
+
+**Example**
+```
+Type:		AUTO 10,5<CR>
+Displayed:	>
+Type:		<SPACE>
+Displayed:	>10
+Type:		HOME:CLEAR<CR>
+Type:		<SPACE>
+Displayed:	>15
+```
+
+## The AUTOFF command
+This command disables the AUTO mode.
+
+The syntax for this command is as follows:
+
+	AUTOF<F>
+
+**Example**<br>
+First execute the previous example, then:
+```
+Type:		AUTOFF<CR>
+Displayed:	>
+Type:		<SPACE>
+Displayed:	> 	(AUTO mode has been disabled)
+```
