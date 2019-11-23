@@ -316,19 +316,19 @@ These error messages appear on the last line of the screen. For additional infor
 **FILE NOT FOUND**<br>
 You computer can’t find the specified Applesoft program on the floppy disk. You may have misspelled the name of the program or inserted the wrong floppy disk.<br>
 **I/O ERROR**<br>
-The computer cannot read the data from the floppy disk. The magnetic media may be damaged or you may have failed to properly close the drive’s lid.<br>
+The computer cannot read the data from the floppy disk. The magnetic media may be damaged or you may have failed to properly close the drive’s lid.<p>
 **DISK FULL**<br>
-Your floppy disk doesn’t have enough free space to save your program.<br>
+Your floppy disk doesn’t have enough free space to save your program.<p>
 **WRITE PROTECTED**<br>
 You tried to write data to a write-protected floppy disk. Remove the write-protect tab before saving your program.<br>
 
 ## G.A.P.E. error messages
 
 **SORRY**<br>
-G.A.P.E couldn’t understand the command you entered. You probably misspelled the name of the command. Please check the syntax of the command you want to use.<br>
+G.A.P.E couldn’t understand the command you entered. You probably misspelled the name of the command. Please check the syntax of the command you want to use.<p>
 **NO SUCH LINE**<br>
-The line you want G.A.P.E. to point to doesn’t exist.<br>
-**BAD ARG #**
+The line you want G.A.P.E. to point to doesn’t exist.<p>
+**BAD ARG #**<br>
 You have provided an incorrect argument value to a command. Please check the syntax of the command you want to use. The argument value may be out-of-bounds.<p>
 **TOP**<br>
 You have reached the first line of the program.<p>
