@@ -165,6 +165,5 @@ Here is a list of all the Applesoft keywords that can be quickly entered by usin
 
 This list contains a lot of BASIC keywords and that is why I have tried to make it as easy as possible to remember. In general, the first letter of the Applesoft function name matches the key that needs to be pressed in order to invoke it. However, there are exceptions because there are some function names that start with the same letter (i.e. PEEK and POKE). In those cases I have tried to group function names by themes. For example, PEEK, POKE and CALL (advanced functions for users who have a deeper knowledge of how the computer works) have been assigned consecutive letters, which should make them easier to memorize.
 
-**Restrictions**
-
+**Restrictions**<br>
 The ESCape functions are not available in EDIT mode since that key has a different use in that mode. This is something that we will discuss later on in this manual.
