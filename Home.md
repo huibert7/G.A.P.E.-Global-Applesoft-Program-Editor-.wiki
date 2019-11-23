@@ -215,3 +215,11 @@ The syntax for this command is as follows:
 
 **Note**<br>
 Since column numbers are placed below the cursor (in a protected area of the screen) there is no risk that you could erase them accidentally or that they could interfere with anything you type.
+
+## The NOCOLUMN command
+Disables the COLUMN mode and unlocks the penultimate line of the screen.
+
+The syntax for this command is as follows:
+
+	NO<COLUMN>
+
