@@ -65,3 +65,27 @@ Type:		BOTTOM<CR>
 Displayed:	BOTTOM
 		50 END
 ```
+## The NEXT command
+This command moves the pointer X program lines up or down (depending on the sign of X) and displays it.
+
+The syntax for this command is as follows:
+
+	N<EXT> <-> <NUMBER>
+
+**Example**
+```
+Type:		TOP<CR>
+Displayed:	TOP
+		10  HOME
+		  : VTAB 10
+		  : HTAB 5
+Type:		N<CR>
+Displayed:	20 INPUT “ENTER THE ANGLE IN RADIANS”;A
+Type:		N 2<CR>
+Displayed:	40 PRINT “ANGLE IN DEGREES = ”;A
+Type:		NEXT 5<CR>
+Displayed:	BOTTOM                  (The program has reached the “bottom”)
+		50 END
+Type:		N -2<CR>
+Displayed:	30 A= (A*180)/3.14
+```
