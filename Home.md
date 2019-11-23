@@ -322,7 +322,7 @@ Your floppy disk doesn’t have enough free space to save your program.<br>
 **WRITE PROTECTED**<br>
 You tried to write data to a write-protected floppy disk. Remove the write-protect tab before saving your program.<br>
 
-##G.A.P.E. error messages
+## G.A.P.E. error messages
 
 **SORRY**<br>
 G.A.P.E couldn’t understand the command you entered. You probably misspelled the name of the command. Please check the syntax of the command you want to use.<br>
