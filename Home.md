@@ -162,3 +162,8 @@ Displayed:	10  HOME
 Typing a long BASIC program can be a tedious, error-prone task, specially for those of us who aren’t great typists. Even for those who master their keyboard perfectly, productivity can be greatly enhanced by reducing the number of keystrokes required to enter a program. That is why G.A.P.E. provides a system to type in any of the Applesoft BASIC keywords by just pressing two keys (ESC followed by the key corresponding to the desired keyword).
 
 Here is a list of all the Applesoft keywords that can be quickly entered by using the ESCape key with their corresponding shortcut.
+
+This list contains a lot of BASIC keywords and that is why I have tried to make it as easy as possible to remember. In general, the first letter of the Applesoft function name matches the key that needs to be pressed in order to invoke it. However, there are exceptions because there are some function names that start with the same letter (i.e. PEEK and POKE). In those cases I have tried to group function names by themes. For example, PEEK, POKE and CALL (advanced functions for users who have a deeper knowledge of how the computer works) have been assigned consecutive letters, which should make them easier to memorize.
+
+**Restrictions**
+The ESCape functions are not available in EDIT mode since that key has a different use in that mode. This is something that we will discuss later on in this manual.
