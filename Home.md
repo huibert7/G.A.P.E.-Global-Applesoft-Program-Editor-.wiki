@@ -4,7 +4,7 @@
 
 The manuals are also available in PDF format.
 
-* [English] https://github.com/huibert7/G.A.P.E.-Global-Applesoft-Program-Editor-/blob/master/Documentation/Manuals/GAPE_Manual(English)
+* [English](https://github.com/huibert7/G.A.P.E.-Global-Applesoft-Program-Editor-/blob/master/Documentation/Manuals/GAPE_Manual(English).pdf)
 * [French]
 * [Spanish]
 
