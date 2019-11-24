@@ -33,6 +33,7 @@ Type:		Y
 Type:		T <CR>
 Displayed:	NO PROGRAM IS LOADED	(The program has been erased)
 ```
+[[https://github.com/huibert7/G.A.P.E.-Global-Applesoft-Program-Editor-/blob/master/Documentation/Screenshots/NEW Command.png|alt=NEW Command]]
 
 # Position commands
 Unlike Applesoft BASIC which treats your program simply as an unconnected collection of program lines, G.A.P.E. treats your program as a file. That is what gives G.A.P.E. its power to quickly move within your program and the reason why it has the word “GLOBAL” in its name.
