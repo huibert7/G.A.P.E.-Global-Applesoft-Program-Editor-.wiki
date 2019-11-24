@@ -216,6 +216,8 @@ The syntax for this command is as follows:
 
 	C<OLUMN>
 
+[[https://github.com/huibert7/G.A.P.E.-Global-Applesoft-Program-Editor-/blob/master/Documentation/Screenshots/COL Command.png|alt=COL Command]]
+
 **Note**<br>
 Since column numbers are placed below the cursor (in a protected area of the screen) there is no risk that you could erase them accidentally or that they could interfere with anything you type.
 
