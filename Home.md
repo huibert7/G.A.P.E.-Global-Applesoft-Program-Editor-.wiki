@@ -5,8 +5,8 @@
 The manuals are also available in PDF format.
 
 * [English](https://github.com/huibert7/G.A.P.E.-Global-Applesoft-Program-Editor-/blob/master/Documentation/Manuals/GAPE_Manual(English).pdf)
-* [French]
-* [Spanish]
+* [French](https://github.com/huibert7/G.A.P.E.-Global-Applesoft-Program-Editor-/blob/master/Documentation/Manuals/GAPE_Manual(Francais).pdf)
+* [Spanish](https://github.com/huibert7/G.A.P.E.-Global-Applesoft-Program-Editor-/blob/master/Documentation/Manuals/GAPE_Manual(Espanol).pdf)
 
 # Control commands
 These commands are triggered by simultaneously pressing the CTRL (ConTRol) key and a second one. Control commands can only be invoked when the cursor is blinking on the first column of the screen.
